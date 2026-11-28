@@ -1,15 +1,15 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-11-27",
-  "total": 26487,
-  "stars": 2835,
+  "checkedOn": "2026-11-28",
+  "total": 26976,
+  "stars": 2876,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
   "repositories": [
     {
       "name": "akron",
-      "downloads": 8514,
+      "downloads": 8650,
       "excludedDownloads": 200
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1186,
+      "downloads": 1188,
       "excludedDownloads": 0
     },
     {
@@ -53,19 +53,24 @@
       "excludedDownloads": 25
     },
     {
+      "name": "enquadre",
+      "downloads": 16,
+      "excludedDownloads": 1
+    },
+    {
       "name": "galleton",
       "downloads": 0,
       "excludedDownloads": 0
     },
     {
       "name": "gitquarry",
-      "downloads": 339,
+      "downloads": 343,
       "excludedDownloads": 28
     },
     {
       "name": "kagi-cli",
-      "downloads": 8735,
-      "excludedDownloads": 559
+      "downloads": 8753,
+      "excludedDownloads": 564
     },
     {
       "name": "keyflare-qmk-tool",
@@ -99,7 +104,7 @@
     },
     {
       "name": "moji",
-      "downloads": 305,
+      "downloads": 306,
       "excludedDownloads": 0
     },
     {
@@ -119,13 +124,13 @@
     },
     {
       "name": "openvector",
-      "downloads": 1273,
-      "excludedDownloads": 67
+      "downloads": 1569,
+      "excludedDownloads": 72
     },
     {
       "name": "pangram-cli",
-      "downloads": 299,
-      "excludedDownloads": 68
+      "downloads": 305,
+      "excludedDownloads": 70
     },
     {
       "name": "protoncode",
@@ -149,8 +154,8 @@
     },
     {
       "name": "reddit-cli",
-      "downloads": 31,
-      "excludedDownloads": 18
+      "downloads": 34,
+      "excludedDownloads": 20
     },
     {
       "name": "remind-me-later",
@@ -204,23 +209,23 @@
     },
     {
       "name": "veskforge",
-      "downloads": 447,
+      "downloads": 449,
       "excludedDownloads": 0
     },
     {
       "name": "veyoff",
-      "downloads": 84,
+      "downloads": 86,
       "excludedDownloads": 0
     },
     {
       "name": "vinted-cli",
-      "downloads": 262,
+      "downloads": 263,
       "excludedDownloads": 176
     },
     {
       "name": "wallapop-cli",
-      "downloads": 905,
-      "excludedDownloads": 498
+      "downloads": 907,
+      "excludedDownloads": 499
     },
     {
       "name": "YAWN60",
