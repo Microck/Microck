@@ -1,15 +1,15 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-11-28",
-  "total": 26976,
-  "stars": 2876,
+  "checkedOn": "2026-11-29",
+  "total": 27385,
+  "stars": 2902,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
   "repositories": [
     {
       "name": "akron",
-      "downloads": 8650,
+      "downloads": 8795,
       "excludedDownloads": 200
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1188,
+      "downloads": 1194,
       "excludedDownloads": 0
     },
     {
@@ -54,8 +54,8 @@
     },
     {
       "name": "enquadre",
-      "downloads": 16,
-      "excludedDownloads": 1
+      "downloads": 64,
+      "excludedDownloads": 4
     },
     {
       "name": "galleton",
@@ -64,13 +64,13 @@
     },
     {
       "name": "gitquarry",
-      "downloads": 343,
+      "downloads": 344,
       "excludedDownloads": 28
     },
     {
       "name": "kagi-cli",
-      "downloads": 8753,
-      "excludedDownloads": 564
+      "downloads": 8798,
+      "excludedDownloads": 575
     },
     {
       "name": "keyflare-qmk-tool",
@@ -119,18 +119,18 @@
     },
     {
       "name": "opencode-studio",
-      "downloads": 44,
-      "excludedDownloads": 20
+      "downloads": 46,
+      "excludedDownloads": 21
     },
     {
       "name": "openvector",
-      "downloads": 1569,
-      "excludedDownloads": 72
+      "downloads": 1711,
+      "excludedDownloads": 78
     },
     {
       "name": "pangram-cli",
-      "downloads": 305,
-      "excludedDownloads": 70
+      "downloads": 307,
+      "excludedDownloads": 71
     },
     {
       "name": "protoncode",
@@ -139,8 +139,8 @@
     },
     {
       "name": "raft",
-      "downloads": 432,
-      "excludedDownloads": 85
+      "downloads": 436,
+      "excludedDownloads": 87
     },
     {
       "name": "ravenbin-cli",
@@ -154,8 +154,8 @@
     },
     {
       "name": "reddit-cli",
-      "downloads": 34,
-      "excludedDownloads": 20
+      "downloads": 35,
+      "excludedDownloads": 21
     },
     {
       "name": "remind-me-later",
@@ -194,7 +194,7 @@
     },
     {
       "name": "tuneport",
-      "downloads": 290,
+      "downloads": 293,
       "excludedDownloads": 0
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "name": "veskforge",
-      "downloads": 449,
+      "downloads": 450,
       "excludedDownloads": 0
     },
     {
@@ -219,13 +219,13 @@
     },
     {
       "name": "vinted-cli",
-      "downloads": 263,
-      "excludedDownloads": 176
+      "downloads": 266,
+      "excludedDownloads": 179
     },
     {
       "name": "wallapop-cli",
-      "downloads": 907,
-      "excludedDownloads": 499
+      "downloads": 913,
+      "excludedDownloads": 504
     },
     {
       "name": "YAWN60",
