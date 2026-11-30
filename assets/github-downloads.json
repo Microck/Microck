@@ -1,15 +1,15 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-11-29",
-  "total": 27385,
-  "stars": 2902,
+  "checkedOn": "2026-11-30",
+  "total": 28008,
+  "stars": 2930,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
   "repositories": [
     {
       "name": "akron",
-      "downloads": 8795,
+      "downloads": 8968,
       "excludedDownloads": 200
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1194,
+      "downloads": 1198,
       "excludedDownloads": 0
     },
     {
@@ -39,12 +39,12 @@
     },
     {
       "name": "Celeste-QuarziteSkin",
-      "downloads": 9,
+      "downloads": 10,
       "excludedDownloads": 0
     },
     {
       "name": "chudvault",
-      "downloads": 12,
+      "downloads": 13,
       "excludedDownloads": 0
     },
     {
@@ -54,8 +54,8 @@
     },
     {
       "name": "enquadre",
-      "downloads": 64,
-      "excludedDownloads": 4
+      "downloads": 167,
+      "excludedDownloads": 23
     },
     {
       "name": "galleton",
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 8798,
-      "excludedDownloads": 575
+      "downloads": 8886,
+      "excludedDownloads": 590
     },
     {
       "name": "keyflare-qmk-tool",
@@ -79,7 +79,7 @@
     },
     {
       "name": "kimi-k2-stealth-extension",
-      "downloads": 17,
+      "downloads": 18,
       "excludedDownloads": 0
     },
     {
@@ -104,12 +104,12 @@
     },
     {
       "name": "moji",
-      "downloads": 306,
+      "downloads": 307,
       "excludedDownloads": 0
     },
     {
       "name": "mullgate",
-      "downloads": 292,
+      "downloads": 293,
       "excludedDownloads": 37
     },
     {
@@ -124,8 +124,8 @@
     },
     {
       "name": "openvector",
-      "downloads": 1711,
-      "excludedDownloads": 78
+      "downloads": 1944,
+      "excludedDownloads": 82
     },
     {
       "name": "pangram-cli",
@@ -134,7 +134,7 @@
     },
     {
       "name": "protoncode",
-      "downloads": 55,
+      "downloads": 57,
       "excludedDownloads": 0
     },
     {
@@ -194,7 +194,7 @@
     },
     {
       "name": "tuneport",
-      "downloads": 293,
+      "downloads": 294,
       "excludedDownloads": 0
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "name": "veskforge",
-      "downloads": 450,
+      "downloads": 452,
       "excludedDownloads": 0
     },
     {
@@ -219,17 +219,17 @@
     },
     {
       "name": "vinted-cli",
-      "downloads": 266,
-      "excludedDownloads": 179
+      "downloads": 267,
+      "excludedDownloads": 180
     },
     {
       "name": "wallapop-cli",
-      "downloads": 913,
-      "excludedDownloads": 504
+      "downloads": 923,
+      "excludedDownloads": 511
     },
     {
       "name": "YAWN60",
-      "downloads": 14,
+      "downloads": 15,
       "excludedDownloads": 0
     }
   ]
