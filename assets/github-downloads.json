@@ -1,8 +1,8 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-05",
-  "total": 30314,
-  "stars": 3064,
+  "checkedOn": "2026-12-06",
+  "total": 30632,
+  "stars": 3097,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -14,7 +14,7 @@
     },
     {
       "name": "ambivalence",
-      "downloads": 135,
+      "downloads": 136,
       "excludedDownloads": 110
     },
     {
@@ -49,13 +49,13 @@
     },
     {
       "name": "elevenlabs-cli",
-      "downloads": 36,
-      "excludedDownloads": 26
+      "downloads": 37,
+      "excludedDownloads": 27
     },
     {
       "name": "enquadre",
-      "downloads": 590,
-      "excludedDownloads": 152
+      "downloads": 637,
+      "excludedDownloads": 162
     },
     {
       "name": "galleton",
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 9207,
-      "excludedDownloads": 639
+      "downloads": 9287,
+      "excludedDownloads": 644
     },
     {
       "name": "keyflare-qmk-tool",
@@ -99,17 +99,17 @@
     },
     {
       "name": "MindLocker",
-      "downloads": 12,
+      "downloads": 13,
       "excludedDownloads": 0
     },
     {
       "name": "moji",
-      "downloads": 323,
+      "downloads": 326,
       "excludedDownloads": 0
     },
     {
       "name": "mullgate",
-      "downloads": 293,
+      "downloads": 307,
       "excludedDownloads": 37
     },
     {
@@ -120,27 +120,27 @@
     {
       "name": "opencode-studio",
       "downloads": 51,
-      "excludedDownloads": 22
+      "excludedDownloads": 23
     },
     {
       "name": "openvector",
-      "downloads": 2692,
-      "excludedDownloads": 98
+      "downloads": 2820,
+      "excludedDownloads": 102
     },
     {
       "name": "pangram-cli",
-      "downloads": 316,
+      "downloads": 317,
       "excludedDownloads": 76
     },
     {
       "name": "protoncode",
-      "downloads": 57,
+      "downloads": 71,
       "excludedDownloads": 0
     },
     {
       "name": "raft",
-      "downloads": 437,
-      "excludedDownloads": 87
+      "downloads": 438,
+      "excludedDownloads": 88
     },
     {
       "name": "ravenbin-cli",
@@ -154,8 +154,8 @@
     },
     {
       "name": "reddit-cli",
-      "downloads": 42,
-      "excludedDownloads": 23
+      "downloads": 45,
+      "excludedDownloads": 26
     },
     {
       "name": "remind-me-later",
@@ -204,7 +204,7 @@
     },
     {
       "name": "vapora",
-      "downloads": 85,
+      "downloads": 86,
       "excludedDownloads": 10
     },
     {
@@ -214,18 +214,18 @@
     },
     {
       "name": "veyoff",
-      "downloads": 87,
+      "downloads": 96,
       "excludedDownloads": 0
     },
     {
       "name": "vinted-cli",
-      "downloads": 285,
+      "downloads": 286,
       "excludedDownloads": 191
     },
     {
       "name": "wallapop-cli",
-      "downloads": 976,
-      "excludedDownloads": 547
+      "downloads": 989,
+      "excludedDownloads": 555
     },
     {
       "name": "YAWN60",
