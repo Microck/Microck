@@ -26,7 +26,7 @@
 
 ---
 
-if the tool forces the user to do things a particular way, then the tool is working against, rather than for, the user | [projects.micr.dev](https://projects.micr.dev/)
+i dont gain a single dollar, atleast star my repos!! | [projects.micr.dev](https://projects.micr.dev/)
 
 <!-- Projects collage (auto-wraps based on screen width) -->
 <!-- <div align="center">
