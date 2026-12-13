@@ -1,8 +1,8 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-12",
-  "total": 32013,
-  "stars": 3171,
+  "checkedOn": "2026-12-13",
+  "total": 32228,
+  "stars": 3179,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1239,
+      "downloads": 1245,
       "excludedDownloads": 0
     },
     {
@@ -54,8 +54,8 @@
     },
     {
       "name": "enquadre",
-      "downloads": 804,
-      "excludedDownloads": 198
+      "downloads": 871,
+      "excludedDownloads": 210
     },
     {
       "name": "galleton",
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 9492,
-      "excludedDownloads": 698
+      "downloads": 9556,
+      "excludedDownloads": 718
     },
     {
       "name": "keyflare-qmk-tool",
@@ -89,7 +89,7 @@
     },
     {
       "name": "md2pkt",
-      "downloads": 2,
+      "downloads": 3,
       "excludedDownloads": 0
     },
     {
@@ -124,8 +124,8 @@
     },
     {
       "name": "openvector",
-      "downloads": 3306,
-      "excludedDownloads": 113
+      "downloads": 3360,
+      "excludedDownloads": 116
     },
     {
       "name": "pangram-cli",
@@ -154,8 +154,8 @@
     },
     {
       "name": "reddit-cli",
-      "downloads": 114,
-      "excludedDownloads": 76
+      "downloads": 115,
+      "excludedDownloads": 77
     },
     {
       "name": "remind-me-later",
@@ -209,7 +209,7 @@
     },
     {
       "name": "veskforge",
-      "downloads": 519,
+      "downloads": 520,
       "excludedDownloads": 0
     },
     {
@@ -219,13 +219,13 @@
     },
     {
       "name": "vinted-cli",
-      "downloads": 440,
-      "excludedDownloads": 246
+      "downloads": 455,
+      "excludedDownloads": 256
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1054,
-      "excludedDownloads": 598
+      "downloads": 1060,
+      "excludedDownloads": 603
     },
     {
       "name": "xianyu-cli",
