@@ -1,8 +1,8 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-13",
-  "total": 32228,
-  "stars": 3179,
+  "checkedOn": "2026-12-14",
+  "total": 32520,
+  "stars": 3182,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1245,
+      "downloads": 1253,
       "excludedDownloads": 0
     },
     {
@@ -54,8 +54,8 @@
     },
     {
       "name": "enquadre",
-      "downloads": 871,
-      "excludedDownloads": 210
+      "downloads": 982,
+      "excludedDownloads": 233
     },
     {
       "name": "galleton",
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 9556,
-      "excludedDownloads": 718
+      "downloads": 9669,
+      "excludedDownloads": 732
     },
     {
       "name": "keyflare-qmk-tool",
@@ -120,16 +120,16 @@
     {
       "name": "opencode-studio",
       "downloads": 60,
-      "excludedDownloads": 27
+      "excludedDownloads": 28
     },
     {
       "name": "openvector",
-      "downloads": 3360,
+      "downloads": 3403,
       "excludedDownloads": 116
     },
     {
       "name": "pangram-cli",
-      "downloads": 321,
+      "downloads": 323,
       "excludedDownloads": 80
     },
     {
@@ -154,8 +154,8 @@
     },
     {
       "name": "reddit-cli",
-      "downloads": 115,
-      "excludedDownloads": 77
+      "downloads": 116,
+      "excludedDownloads": 78
     },
     {
       "name": "remind-me-later",
@@ -209,23 +209,23 @@
     },
     {
       "name": "veskforge",
-      "downloads": 520,
+      "downloads": 523,
       "excludedDownloads": 0
     },
     {
       "name": "veyoff",
-      "downloads": 100,
+      "downloads": 101,
       "excludedDownloads": 0
     },
     {
       "name": "vinted-cli",
-      "downloads": 455,
-      "excludedDownloads": 256
+      "downloads": 462,
+      "excludedDownloads": 261
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1060,
-      "excludedDownloads": 603
+      "downloads": 1063,
+      "excludedDownloads": 606
     },
     {
       "name": "xianyu-cli",
