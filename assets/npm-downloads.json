@@ -1,137 +1,137 @@
 {
   "username": "microck",
-  "through": "2026-12-12",
-  "total": 207921,
+  "through": "2026-12-13",
+  "total": 209693,
   "packages": [
     {
       "name": "@microck/canonfig",
       "start": "2026-08-20",
-      "downloads": 11545
+      "downloads": 11581
     },
     {
       "name": "@microck/cllm",
       "start": "2026-12-09",
-      "downloads": 3351
+      "downloads": 3456
     },
     {
       "name": "@microck/moji",
       "start": "2026-07-10",
-      "downloads": 4763
+      "downloads": 4781
     },
     {
       "name": "@microck/pangram-cli",
       "start": "2026-08-27",
-      "downloads": 1594
+      "downloads": 1602
     },
     {
       "name": "@microck/pangram-cli-darwin-arm64",
       "start": "2026-08-27",
-      "downloads": 1581
+      "downloads": 1590
     },
     {
       "name": "@microck/pangram-cli-darwin-x64",
       "start": "2026-08-27",
-      "downloads": 1509
+      "downloads": 1511
     },
     {
       "name": "@microck/pangram-cli-linux-arm64",
       "start": "2026-08-27",
-      "downloads": 1606
+      "downloads": 1616
     },
     {
       "name": "@microck/pangram-cli-linux-x64",
       "start": "2026-08-27",
-      "downloads": 1728
+      "downloads": 1737
     },
     {
       "name": "@microck/pangram-cli-win32-x64",
       "start": "2026-08-27",
-      "downloads": 1534
+      "downloads": 1535
     },
     {
       "name": "@microck/raft",
       "start": "2026-10-07",
-      "downloads": 3067
+      "downloads": 3073
     },
     {
       "name": "@microck/reddit-cli",
       "start": "2026-11-24",
-      "downloads": 606
+      "downloads": 608
     },
     {
       "name": "@microck/revisor",
       "start": "2026-05-14",
-      "downloads": 1100
+      "downloads": 1130
     },
     {
       "name": "@microck/revisor-darwin-arm64",
       "start": "2026-05-14",
-      "downloads": 873
+      "downloads": 893
     },
     {
       "name": "@microck/revisor-darwin-x64",
       "start": "2026-05-14",
-      "downloads": 834
+      "downloads": 859
     },
     {
       "name": "@microck/revisor-linux-arm64",
       "start": "2026-05-14",
-      "downloads": 852
+      "downloads": 877
     },
     {
       "name": "@microck/revisor-linux-x64",
       "start": "2026-05-14",
-      "downloads": 923
+      "downloads": 943
     },
     {
       "name": "@microck/revisor-win32-arm64",
       "start": "2026-05-14",
-      "downloads": 882
+      "downloads": 907
     },
     {
       "name": "@microck/revisor-win32-x64",
       "start": "2026-05-14",
-      "downloads": 893
+      "downloads": 898
     },
     {
       "name": "@microck/sandbox-sdk-raft",
       "start": "2026-10-31",
-      "downloads": 308
+      "downloads": 310
     },
     {
       "name": "@microck/satelle",
       "start": "2026-08-07",
-      "downloads": 9678
+      "downloads": 9685
     },
     {
       "name": "@microck/satelle-darwin-arm64",
       "start": "2026-08-07",
-      "downloads": 8159
+      "downloads": 8170
     },
     {
       "name": "@microck/satelle-darwin-x64",
       "start": "2026-08-07",
-      "downloads": 7956
+      "downloads": 7962
     },
     {
       "name": "@microck/satelle-linux-arm64-gnu",
       "start": "2026-08-07",
-      "downloads": 8381
+      "downloads": 8387
     },
     {
       "name": "@microck/satelle-linux-x64-gnu",
       "start": "2026-08-07",
-      "downloads": 8689
+      "downloads": 8734
     },
     {
       "name": "@microck/satelle-win32-arm64-msvc",
       "start": "2026-08-07",
-      "downloads": 7813
+      "downloads": 7819
     },
     {
       "name": "@microck/satelle-win32-x64-msvc",
       "start": "2026-08-07",
-      "downloads": 7824
+      "downloads": 7872
     },
     {
       "name": "@microck/traccia",
@@ -141,17 +141,17 @@
     {
       "name": "@microck/xianyu-cli",
       "start": "2026-12-07",
-      "downloads": 509
+      "downloads": 511
     },
     {
       "name": "@microck/xianyu-cli-darwin-arm64",
       "start": "2026-12-07",
-      "downloads": 228
+      "downloads": 232
     },
     {
       "name": "@microck/xianyu-cli-darwin-x64",
       "start": "2026-12-07",
-      "downloads": 295
+      "downloads": 296
     },
     {
       "name": "@microck/xianyu-cli-linux-arm64",
@@ -161,12 +161,12 @@
     {
       "name": "@microck/xianyu-cli-linux-x64",
       "start": "2026-12-07",
-      "downloads": 250
+      "downloads": 255
     },
     {
       "name": "@microck/xianyu-cli-win32-arm64",
       "start": "2026-12-07",
-      "downloads": 320
+      "downloads": 322
     },
     {
       "name": "@microck/xianyu-cli-win32-x64",
@@ -176,42 +176,42 @@
     {
       "name": "@tuireel/core",
       "start": "2026-03-04",
-      "downloads": 208
+      "downloads": 212
     },
     {
       "name": "agy-p",
       "start": "2026-05-22",
-      "downloads": 313
+      "downloads": 316
     },
     {
       "name": "ambivalence",
       "start": "2026-10-18",
-      "downloads": 1409
+      "downloads": 1415
     },
     {
       "name": "camofox-browser-mcp",
       "start": "2026-02-23",
-      "downloads": 2995
+      "downloads": 3026
     },
     {
       "name": "chatgpt-webui-mcp",
       "start": "2026-02-24",
-      "downloads": 2735
+      "downloads": 2771
     },
     {
       "name": "codexport",
       "start": "2026-05-24",
-      "downloads": 6001
+      "downloads": 6172
     },
     {
       "name": "discord-selfbot-mcp",
       "start": "2026-01-04",
-      "downloads": 9583
+      "downloads": 9803
     },
     {
       "name": "elevenlabs-web-cli",
       "start": "2026-10-29",
-      "downloads": 817
+      "downloads": 849
     },
     {
       "name": "galleton",
@@ -221,7 +221,7 @@
     {
       "name": "gitbanana",
       "start": "2026-06-03",
-      "downloads": 644
+      "downloads": 656
     },
     {
       "name": "gitquarry",
@@ -231,82 +231,82 @@
     {
       "name": "kagi-cli",
       "start": "2026-03-16",
-      "downloads": 14321
+      "downloads": 14562
     },
     {
       "name": "md2pkt",
       "start": "2026-04-30",
-      "downloads": 893
+      "downloads": 895
     },
     {
       "name": "mullgate",
       "start": "2026-03-23",
-      "downloads": 2598
+      "downloads": 2599
     },
     {
       "name": "opencode-gitlab-multi-pat",
       "start": "2026-03-11",
-      "downloads": 245
+      "downloads": 250
     },
     {
       "name": "opencode-session-backup",
       "start": "2026-01-29",
-      "downloads": 1160
+      "downloads": 1176
     },
     {
       "name": "opencode-studio-server",
       "start": "2026-01-03",
-      "downloads": 22125
+      "downloads": 22135
     },
     {
       "name": "openvector",
       "start": "2026-11-07",
-      "downloads": 4381
+      "downloads": 4620
     },
     {
       "name": "openvector-wasm",
       "start": "2026-12-02",
-      "downloads": 421
+      "downloads": 426
     },
     {
       "name": "perplexity-webui-mcp",
       "start": "2026-02-07",
-      "downloads": 4581
+      "downloads": 4618
     },
     {
       "name": "satelle",
       "start": "2026-08-07",
-      "downloads": 8750
+      "downloads": 8796
     },
     {
       "name": "semrush-cli",
       "start": "2026-10-14",
-      "downloads": 8978
+      "downloads": 8979
     },
     {
       "name": "sincronizado",
       "start": "2026-01-31",
-      "downloads": 1409
+      "downloads": 1433
     },
     {
       "name": "suno-api-cli",
       "start": "2026-10-07",
-      "downloads": 4911
+      "downloads": 5012
     },
     {
       "name": "tuireel",
       "start": "2026-03-04",
-      "downloads": 216
+      "downloads": 221
     },
     {
       "name": "vinted-cli",
       "start": "2026-10-18",
-      "downloads": 2278
+      "downloads": 2300
     },
     {
       "name": "wallapop-cli",
       "start": "2026-09-17",
-      "downloads": 2547
+      "downloads": 2548
     }
   ]
 }
