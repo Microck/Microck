@@ -1,8 +1,8 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-15",
-  "total": 32922,
-  "stars": 3188,
+  "checkedOn": "2026-12-16",
+  "total": 33133,
+  "stars": 3206,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1259,
+      "downloads": 1260,
       "excludedDownloads": 0
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "name": "enquadre",
-      "downloads": 1003,
+      "downloads": 1010,
       "excludedDownloads": 237
     },
     {
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 9833,
-      "excludedDownloads": 751
+      "downloads": 9895,
+      "excludedDownloads": 759
     },
     {
       "name": "keyflare-qmk-tool",
@@ -104,7 +104,7 @@
     },
     {
       "name": "moji",
-      "downloads": 341,
+      "downloads": 342,
       "excludedDownloads": 0
     },
     {
@@ -120,16 +120,16 @@
     {
       "name": "opencode-studio",
       "downloads": 60,
-      "excludedDownloads": 28
+      "excludedDownloads": 29
     },
     {
       "name": "openvector",
-      "downloads": 3520,
+      "downloads": 3640,
       "excludedDownloads": 120
     },
     {
       "name": "pangram-cli",
-      "downloads": 329,
+      "downloads": 330,
       "excludedDownloads": 82
     },
     {
@@ -154,8 +154,8 @@
     },
     {
       "name": "reddit-cli",
-      "downloads": 122,
-      "excludedDownloads": 79
+      "downloads": 128,
+      "excludedDownloads": 80
     },
     {
       "name": "remind-me-later",
@@ -170,7 +170,7 @@
     {
       "name": "semrush-cli",
       "downloads": 25,
-      "excludedDownloads": 7
+      "excludedDownloads": 8
     },
     {
       "name": "sincronizado",
@@ -198,6 +198,11 @@
       "excludedDownloads": 0
     },
     {
+      "name": "turing-eyes",
+      "downloads": 8,
+      "excludedDownloads": 0
+    },
+    {
       "name": "UndyingTerminal",
       "downloads": 56,
       "excludedDownloads": 0
@@ -209,7 +214,7 @@
     },
     {
       "name": "veskforge",
-      "downloads": 528,
+      "downloads": 531,
       "excludedDownloads": 0
     },
     {
@@ -220,11 +225,11 @@
     {
       "name": "vinted-cli",
       "downloads": 493,
-      "excludedDownloads": 278
+      "excludedDownloads": 279
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1066,
+      "downloads": 1068,
       "excludedDownloads": 608
     },
     {
