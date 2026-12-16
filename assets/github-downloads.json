@@ -1,8 +1,8 @@
 {
   "username": "Microck",
   "checkedOn": "2026-12-16",
-  "total": 33133,
-  "stars": 3206,
+  "total": 33302,
+  "stars": 3224,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1260,
+      "downloads": 1263,
       "excludedDownloads": 0
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "name": "enquadre",
-      "downloads": 1010,
+      "downloads": 1036,
       "excludedDownloads": 237
     },
     {
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 9895,
-      "excludedDownloads": 759
+      "downloads": 9929,
+      "excludedDownloads": 765
     },
     {
       "name": "keyflare-qmk-tool",
@@ -124,7 +124,7 @@
     },
     {
       "name": "openvector",
-      "downloads": 3640,
+      "downloads": 3724,
       "excludedDownloads": 120
     },
     {
@@ -154,8 +154,8 @@
     },
     {
       "name": "reddit-cli",
-      "downloads": 128,
-      "excludedDownloads": 80
+      "downloads": 129,
+      "excludedDownloads": 81
     },
     {
       "name": "remind-me-later",
@@ -224,18 +224,18 @@
     },
     {
       "name": "vinted-cli",
-      "downloads": 493,
-      "excludedDownloads": 279
+      "downloads": 497,
+      "excludedDownloads": 281
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1068,
-      "excludedDownloads": 608
+      "downloads": 1072,
+      "excludedDownloads": 610
     },
     {
       "name": "xianyu-cli",
-      "downloads": 99,
-      "excludedDownloads": 37
+      "downloads": 112,
+      "excludedDownloads": 47
     },
     {
       "name": "YAWN60",
