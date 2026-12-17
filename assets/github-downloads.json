@@ -1,8 +1,8 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-16",
-  "total": 33302,
-  "stars": 3224,
+  "checkedOn": "2026-12-17",
+  "total": 33455,
+  "stars": 3229,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1263,
+      "downloads": 1271,
       "excludedDownloads": 0
     },
     {
@@ -54,8 +54,8 @@
     },
     {
       "name": "enquadre",
-      "downloads": 1036,
-      "excludedDownloads": 237
+      "downloads": 1069,
+      "excludedDownloads": 244
     },
     {
       "name": "galleton",
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 9929,
-      "excludedDownloads": 765
+      "downloads": 9967,
+      "excludedDownloads": 771
     },
     {
       "name": "keyflare-qmk-tool",
@@ -104,7 +104,7 @@
     },
     {
       "name": "moji",
-      "downloads": 342,
+      "downloads": 345,
       "excludedDownloads": 0
     },
     {
@@ -124,12 +124,12 @@
     },
     {
       "name": "openvector",
-      "downloads": 3724,
-      "excludedDownloads": 120
+      "downloads": 3782,
+      "excludedDownloads": 121
     },
     {
       "name": "pangram-cli",
-      "downloads": 330,
+      "downloads": 332,
       "excludedDownloads": 82
     },
     {
@@ -214,23 +214,23 @@
     },
     {
       "name": "veskforge",
-      "downloads": 531,
+      "downloads": 535,
       "excludedDownloads": 0
     },
     {
       "name": "veyoff",
-      "downloads": 101,
+      "downloads": 102,
       "excludedDownloads": 0
     },
     {
       "name": "vinted-cli",
-      "downloads": 497,
-      "excludedDownloads": 281
+      "downloads": 498,
+      "excludedDownloads": 282
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1072,
-      "excludedDownloads": 610
+      "downloads": 1077,
+      "excludedDownloads": 614
     },
     {
       "name": "xianyu-cli",
