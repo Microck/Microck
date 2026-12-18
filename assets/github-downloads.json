@@ -1,8 +1,8 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-17",
-  "total": 33455,
-  "stars": 3229,
+  "checkedOn": "2026-12-18",
+  "total": 33593,
+  "stars": 3233,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -24,12 +24,12 @@
     },
     {
       "name": "bettersaves",
-      "downloads": 6,
+      "downloads": 7,
       "excludedDownloads": 0
     },
     {
       "name": "boilify",
-      "downloads": 1271,
+      "downloads": 1272,
       "excludedDownloads": 0
     },
     {
@@ -54,8 +54,8 @@
     },
     {
       "name": "enquadre",
-      "downloads": 1069,
-      "excludedDownloads": 244
+      "downloads": 1074,
+      "excludedDownloads": 245
     },
     {
       "name": "galleton",
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 9967,
-      "excludedDownloads": 771
+      "downloads": 9991,
+      "excludedDownloads": 785
     },
     {
       "name": "keyflare-qmk-tool",
@@ -109,7 +109,7 @@
     },
     {
       "name": "mullgate",
-      "downloads": 315,
+      "downloads": 317,
       "excludedDownloads": 39
     },
     {
@@ -124,8 +124,8 @@
     },
     {
       "name": "openvector",
-      "downloads": 3782,
-      "excludedDownloads": 121
+      "downloads": 3850,
+      "excludedDownloads": 122
     },
     {
       "name": "pangram-cli",
@@ -134,12 +134,12 @@
     },
     {
       "name": "protoncode",
-      "downloads": 73,
+      "downloads": 93,
       "excludedDownloads": 0
     },
     {
       "name": "raft",
-      "downloads": 483,
+      "downloads": 484,
       "excludedDownloads": 95
     },
     {
@@ -204,7 +204,7 @@
     },
     {
       "name": "UndyingTerminal",
-      "downloads": 56,
+      "downloads": 59,
       "excludedDownloads": 0
     },
     {
@@ -214,23 +214,23 @@
     },
     {
       "name": "veskforge",
-      "downloads": 535,
+      "downloads": 538,
       "excludedDownloads": 0
     },
     {
       "name": "veyoff",
-      "downloads": 102,
+      "downloads": 103,
       "excludedDownloads": 0
     },
     {
       "name": "vinted-cli",
-      "downloads": 498,
-      "excludedDownloads": 282
+      "downloads": 503,
+      "excludedDownloads": 286
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1077,
-      "excludedDownloads": 614
+      "downloads": 1081,
+      "excludedDownloads": 615
     },
     {
       "name": "xianyu-cli",
