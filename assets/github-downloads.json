@@ -1,8 +1,8 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-18",
-  "total": 33593,
-  "stars": 3233,
+  "checkedOn": "2026-12-19",
+  "total": 33674,
+  "stars": 3240,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1272,
+      "downloads": 1276,
       "excludedDownloads": 0
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "name": "enquadre",
-      "downloads": 1074,
+      "downloads": 1079,
       "excludedDownloads": 245
     },
     {
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 9991,
-      "excludedDownloads": 785
+      "downloads": 10014,
+      "excludedDownloads": 796
     },
     {
       "name": "keyflare-qmk-tool",
@@ -124,7 +124,7 @@
     },
     {
       "name": "openvector",
-      "downloads": 3850,
+      "downloads": 3893,
       "excludedDownloads": 122
     },
     {
@@ -214,7 +214,7 @@
     },
     {
       "name": "veskforge",
-      "downloads": 538,
+      "downloads": 539,
       "excludedDownloads": 0
     },
     {
@@ -224,13 +224,13 @@
     },
     {
       "name": "vinted-cli",
-      "downloads": 503,
+      "downloads": 504,
       "excludedDownloads": 286
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1081,
-      "excludedDownloads": 615
+      "downloads": 1085,
+      "excludedDownloads": 618
     },
     {
       "name": "xianyu-cli",
