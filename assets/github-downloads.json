@@ -1,15 +1,15 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-20",
-  "total": 34038,
-  "stars": 3243,
+  "checkedOn": "2026-12-21",
+  "total": 34242,
+  "stars": 3255,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
   "repositories": [
     {
       "name": "akron",
-      "downloads": 9525,
+      "downloads": 9527,
       "excludedDownloads": 200
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1283,
+      "downloads": 1286,
       "excludedDownloads": 0
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "name": "enquadre",
-      "downloads": 1098,
+      "downloads": 1128,
       "excludedDownloads": 245
     },
     {
@@ -69,8 +69,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 10131,
-      "excludedDownloads": 813
+      "downloads": 10164,
+      "excludedDownloads": 819
     },
     {
       "name": "keyflare-qmk-tool",
@@ -104,7 +104,7 @@
     },
     {
       "name": "moji",
-      "downloads": 346,
+      "downloads": 349,
       "excludedDownloads": 0
     },
     {
@@ -124,12 +124,12 @@
     },
     {
       "name": "openvector",
-      "downloads": 3948,
-      "excludedDownloads": 126
+      "downloads": 4037,
+      "excludedDownloads": 130
     },
     {
       "name": "pangram-cli",
-      "downloads": 333,
+      "downloads": 334,
       "excludedDownloads": 82
     },
     {
@@ -154,8 +154,8 @@
     },
     {
       "name": "reddit-cli",
-      "downloads": 129,
-      "excludedDownloads": 81
+      "downloads": 132,
+      "excludedDownloads": 83
     },
     {
       "name": "remind-me-later",
@@ -214,7 +214,7 @@
     },
     {
       "name": "veskforge",
-      "downloads": 541,
+      "downloads": 542,
       "excludedDownloads": 0
     },
     {
@@ -224,18 +224,18 @@
     },
     {
       "name": "vinted-cli",
-      "downloads": 507,
-      "excludedDownloads": 287
+      "downloads": 509,
+      "excludedDownloads": 288
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1089,
-      "excludedDownloads": 622
+      "downloads": 1125,
+      "excludedDownloads": 644
     },
     {
       "name": "xianyu-cli",
-      "downloads": 113,
-      "excludedDownloads": 48
+      "downloads": 114,
+      "excludedDownloads": 49
     },
     {
       "name": "YAWN60",
