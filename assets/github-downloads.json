@@ -1,8 +1,8 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-23",
-  "total": 38169,
-  "stars": 3267,
+  "checkedOn": "2026-12-24",
+  "total": 38360,
+  "stars": 3286,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -14,8 +14,8 @@
     },
     {
       "name": "ambivalence",
-      "downloads": 184,
-      "excludedDownloads": 120
+      "downloads": 186,
+      "excludedDownloads": 121
     },
     {
       "name": "ancla",
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1323,
+      "downloads": 1327,
       "excludedDownloads": 0
     },
     {
@@ -49,28 +49,28 @@
     },
     {
       "name": "elevenlabs-cli",
-      "downloads": 91,
-      "excludedDownloads": 54
+      "downloads": 100,
+      "excludedDownloads": 60
     },
     {
       "name": "enquadre",
-      "downloads": 1527,
+      "downloads": 1534,
       "excludedDownloads": 296
     },
     {
       "name": "galleton",
-      "downloads": 112,
+      "downloads": 170,
       "excludedDownloads": 2
     },
     {
       "name": "gitquarry",
-      "downloads": 680,
+      "downloads": 683,
       "excludedDownloads": 52
     },
     {
       "name": "kagi-cli",
-      "downloads": 11032,
-      "excludedDownloads": 895
+      "downloads": 11053,
+      "excludedDownloads": 907
     },
     {
       "name": "keyflare-qmk-tool",
@@ -84,8 +84,8 @@
     },
     {
       "name": "lsops",
-      "downloads": 23,
-      "excludedDownloads": 23
+      "downloads": 24,
+      "excludedDownloads": 24
     },
     {
       "name": "md2pkt",
@@ -104,7 +104,7 @@
     },
     {
       "name": "moji",
-      "downloads": 363,
+      "downloads": 365,
       "excludedDownloads": 0
     },
     {
@@ -119,18 +119,18 @@
     },
     {
       "name": "opencode-studio",
-      "downloads": 68,
+      "downloads": 70,
       "excludedDownloads": 37
     },
     {
       "name": "openvector",
-      "downloads": 4229,
-      "excludedDownloads": 143
+      "downloads": 4272,
+      "excludedDownloads": 145
     },
     {
       "name": "pangram-cli",
-      "downloads": 418,
-      "excludedDownloads": 96
+      "downloads": 423,
+      "excludedDownloads": 97
     },
     {
       "name": "protoncode",
@@ -159,7 +159,7 @@
     },
     {
       "name": "reddit-cli",
-      "downloads": 167,
+      "downloads": 169,
       "excludedDownloads": 92
     },
     {
@@ -194,7 +194,7 @@
     },
     {
       "name": "tailstick",
-      "downloads": 213,
+      "downloads": 214,
       "excludedDownloads": 0
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "name": "turing-eyes",
-      "downloads": 14,
+      "downloads": 15,
       "excludedDownloads": 0
     },
     {
@@ -234,13 +234,13 @@
     },
     {
       "name": "vinted-cli",
-      "downloads": 645,
-      "excludedDownloads": 339
+      "downloads": 653,
+      "excludedDownloads": 345
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1247,
-      "excludedDownloads": 682
+      "downloads": 1269,
+      "excludedDownloads": 692
     },
     {
       "name": "xianyu-cli",
