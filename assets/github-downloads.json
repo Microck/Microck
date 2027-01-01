@@ -1,8 +1,8 @@
 {
   "username": "Microck",
-  "checkedOn": "2026-12-31",
-  "total": 44787,
-  "stars": 3469,
+  "checkedOn": "2027-01-01",
+  "total": 44974,
+  "stars": 3477,
   "disabledRepositories": [
     "SecPlus-AI-Quizzer"
   ],
@@ -14,7 +14,7 @@
     },
     {
       "name": "ambivalence",
-      "downloads": 238,
+      "downloads": 239,
       "excludedDownloads": 128
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "boilify",
-      "downloads": 1394,
+      "downloads": 1400,
       "excludedDownloads": 0
     },
     {
@@ -54,12 +54,12 @@
     },
     {
       "name": "colab-share",
-      "downloads": 10,
-      "excludedDownloads": 2
+      "downloads": 15,
+      "excludedDownloads": 3
     },
     {
       "name": "ekorre",
-      "downloads": 411,
+      "downloads": 412,
       "excludedDownloads": 31
     },
     {
@@ -69,12 +69,12 @@
     },
     {
       "name": "enquadre",
-      "downloads": 3430,
-      "excludedDownloads": 524
+      "downloads": 3486,
+      "excludedDownloads": 534
     },
     {
       "name": "galleton",
-      "downloads": 283,
+      "downloads": 287,
       "excludedDownloads": 3
     },
     {
@@ -84,7 +84,7 @@
     },
     {
       "name": "gitquarry",
-      "downloads": 881,
+      "downloads": 884,
       "excludedDownloads": 66
     },
     {
@@ -94,8 +94,8 @@
     },
     {
       "name": "kagi-cli",
-      "downloads": 12034,
-      "excludedDownloads": 1013
+      "downloads": 12070,
+      "excludedDownloads": 1022
     },
     {
       "name": "keyflare-qmk-tool",
@@ -134,13 +134,13 @@
     },
     {
       "name": "moji",
-      "downloads": 380,
+      "downloads": 381,
       "excludedDownloads": 0
     },
     {
       "name": "mullgate",
-      "downloads": 519,
-      "excludedDownloads": 69
+      "downloads": 547,
+      "excludedDownloads": 84
     },
     {
       "name": "old-f3",
@@ -149,13 +149,13 @@
     },
     {
       "name": "opencode-studio",
-      "downloads": 87,
+      "downloads": 89,
       "excludedDownloads": 46
     },
     {
       "name": "openvector",
-      "downloads": 4706,
-      "excludedDownloads": 176
+      "downloads": 4740,
+      "excludedDownloads": 177
     },
     {
       "name": "pangram-cli",
@@ -164,7 +164,7 @@
     },
     {
       "name": "protoncode",
-      "downloads": 171,
+      "downloads": 172,
       "excludedDownloads": 0
     },
     {
@@ -174,7 +174,7 @@
     },
     {
       "name": "raft",
-      "downloads": 1005,
+      "downloads": 1007,
       "excludedDownloads": 137
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "name": "sheepit-cli",
-      "downloads": 50,
+      "downloads": 55,
       "excludedDownloads": 14
     },
     {
@@ -254,7 +254,7 @@
     },
     {
       "name": "veskforge",
-      "downloads": 726,
+      "downloads": 727,
       "excludedDownloads": 0
     },
     {
@@ -269,8 +269,8 @@
     },
     {
       "name": "wallapop-cli",
-      "downloads": 1396,
-      "excludedDownloads": 740
+      "downloads": 1397,
+      "excludedDownloads": 741
     },
     {
       "name": "xianyu-cli",
